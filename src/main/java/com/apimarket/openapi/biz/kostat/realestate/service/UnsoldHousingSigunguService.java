@@ -79,7 +79,8 @@ public class UnsoldHousingSigunguService extends YyyymmService{
 				dataMap.put("YYYYMM", prdDe);
 				dataMap.put("SIDO_NM", c1Nm);
 				dataMap.put("SIGUNGU_NM", c2Nm);
-				dataMap.put("INDEX", dt);
+				dataMap.put("CNT", dt);
+				dataMap.put("ORDER_NUM", String.valueOf(i));
 
 				System.out.println(dataMap.toString());
 				statRealEstateRepository.insertStatUnsoldHousingSigungu(dataMap);

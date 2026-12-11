@@ -43,6 +43,7 @@
 	,SIDO_NM
 	,SIGUNGU_NM
 	,CNT
+	,ORDER_NUM
 	,CREATE_TIME
 	,CREATE_USER
 	)
@@ -51,6 +52,7 @@
 	, #{SIDO_NM}
 	, #{SIGUNGU_NM}
 	, #{CNT}
+	, #{ORDER_NUM}
     , now()
     , 'system'
 	)
