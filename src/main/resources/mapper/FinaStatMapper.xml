@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="mapper.FinaStatMapper">
+
+    <insert id="insertFinaStat" parameterType="com.apimarket.openapi.biz.apis.model.FinaStatVO" >
+    INSERT INTO FINA_STAT
+    (
+     CRNO
+    ,BIZ_YEAR
+    ,CUR_CD
+    ,FNCL_DCD
+    ,ACIT_ID
+    ,BAS_DT
+    ,FNCL_DCD_NM
+    ,ACIT_NM
+    ,CRTM_ACIT_AMT
+    ,PVTR_ACIT_AMT
+    ,BPVTR_ACIT_AMT
+    ,CREATE_TIME
+    ,CREATE_USER
+    )
+     VALUES (
+     #{crno}
+    ,#{bizYear}
+    ,#{curCd}
+    ,#{fnclDcd}
+    ,#{acitId}
+    ,#{basDt}
+    ,#{fnclDcdNm}
+    ,#{acitNm}
+    ,#{crtmAcitAmt}
+    ,#{pvtrAcitAmt}
+    ,#{bpvtrAcitAmt}
+    , now()
+    , 'system'    )
+    </insert>
+
+    <delete id="deleteFinaStat" parameterType="com.apimarket.openapi.biz.apis.model.FinaStatVO" >
+    DELETE FROM FINA_STAT
+    WHERE CRNO = #{crno}
+      AND BIZ_YEAR = #{bizYear}
+    </delete>
+
+
+</mapper>
